@@ -1,0 +1,20 @@
+{
+  "name": "splinter",
+  "package": "splinter",
+  "version": "1.0.0",
+  "title": "مكتبة splinter — اختبار تطبيقات الويب للغة APL",
+  "description": "اختبار تطبيقات الويب. كلمات عربية للغة APL تلف حزمة splinter.",
+  "entry": "splinter_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "splinter"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "splinter"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-splinter"
+}
